@@ -5,11 +5,11 @@ export default function Home() {
       {/* Header */}
       <header className="bg-gray-900 text-white px-6 py-8 rounded mb-6">
         <h1 className="text-4xl font-bold text-white text-red-500 mb-1">David Albornoz</h1>
-        <p className="text-sm text-gray-300">
+        <p className="text-sm text-gray-200">
           Tampa, FL | 813-589-6494 | davidalbornozz03@gmail.com |{" "}
-          <a href="http://www.linkedin.com/in/david-albornoz" className="text-blue-400 underline">LinkedIn</a>{" "}
+          <a href="http://www.linkedin.com/in/david-albornoz" className="text-blue-400 underline">LinkedIn Profile</a>{" "}
           |{" "}
-          <a href="https://github.com/daviidalbornoz" className="text-blue-400 underline">GitHub</a>
+          <a href="https://github.com/daviidalbornoz" className="text-blue-400 underline">GitHub Profile</a>
         </p>
       </header>
 
@@ -17,7 +17,7 @@ export default function Home() {
 
         {/* Education */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3">Education</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3 border-l-4 border-blue-600 pl-3">Education</h2>
           <div className="flex justify-between">
             <div>
               <p className="font-semibold">University of South Florida</p>
@@ -32,7 +32,7 @@ export default function Home() {
 
         {/* Skills */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3">Skills</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3 border-l-4 border-blue-600 pl-3">Skills</h2>
           <p className="text-sm text-gray-700 mb-1"><span className="font-semibold">Microsoft:</span> Word (Proficient), PowerPoint (Proficient), Excel (Proficient)</p>
           <p className="text-sm text-gray-700 mb-1"><span className="font-semibold">Languages:</span> English (Native), Spanish (Fluent)</p>
           <p className="text-sm text-gray-700"><span className="font-semibold">Coding/Technical:</span> Arduino (Basic), Python (Basic), Google Colab (Basic), Tableau (Basic)</p>
@@ -40,7 +40,7 @@ export default function Home() {
 
         {/* Experience */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-4">Experience</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3 border-l-4 border-blue-600 pl-3">Experience</h2>
 
           <div className="mb-4">
             <div className="flex justify-between">
@@ -106,7 +106,7 @@ export default function Home() {
 
         {/* Leadership */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-4">Leadership</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-4 border-l-4 border-blue-600 pl-3">Leadership</h2>
 
           <div className="mb-4">
             <div className="flex justify-between">
@@ -143,7 +143,7 @@ export default function Home() {
 
         {/* Volunteering */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3">Volunteering</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-3 border-l-4 border-blue-600 pl-3">Volunteering</h2>
           <div className="flex justify-between">
             <div>
               <p className="font-semibold">Community Food Pantry</p>
@@ -162,7 +162,7 @@ export default function Home() {
 
         {/* Projects */}
         <section className="border-t border-gray-200 pt-6 mt-6">
-          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-4">Projects</h2>
+          <h2 className="text-xl font-bold uppercase tracking-wide text-gray-800 mb-4 border-l-4 border-blue-600 pl-3">Projects</h2>
           <div className="mb-4">
             <p className="font-semibold">Cinema Select — AI-Assisted Movie Recommendation Engine</p>
             <p className="text-sm italic text-gray-600 mb-1">HTML, CSS, JavaScript, Git, GitHub, REST APIs | Spring 2025</p>
@@ -174,7 +174,7 @@ export default function Home() {
           </div>
         </section>
 
-        <footer className="border-t border-gray-200 pt-6 mt-6 text-center text-sm text-gray-400">
+        <footer className="border-t border-gray-200 pt-6 mt-6 text-center text-sm text-gray-600">
           <p>David Albornoz | Tampa, FL</p>
         </footer>
 
